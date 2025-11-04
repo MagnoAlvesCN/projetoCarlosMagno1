@@ -6,7 +6,7 @@ public class CMAN10 {
 	
 	public static void main(String[]args) {
 		System.out.println("************************");
-		System.out.println("**Aluno; Carlos Magno Alves Nascimento Mat: 0025467**");
+		System.out.println("**Aluno: Carlos Magno Alves Nascimento Mat: 0025467**");
 		System.out.println("* Classe CMAN10 -Descrição do programa**");
 		System.out.println("*************************");
 		
